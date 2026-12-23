@@ -1,0 +1,6 @@
+{
+  "name": "MA Perfumes",
+  "description": "Luxury perfumes, oud blends, and curated 5ml discovery tester boxes with nationwide Cash on Delivery across Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
